@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Velqore</title>
+<meta name="claude:search" content="A home page for Velqore, a home decor brand selling sculptural vases. Visitors browse a featured vase, close-up details of the vase, a product collection, the brand story and a short brand film, and can add pieces to a basket. Cream, charcoal and dusty blue with an elegant serif, like a boutique online shop.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calm, refined boutique. IDEA: a printed lookbook for a home studio.
+   PICTURE: the vase in an arched frame on charcoal, the brand's own photo.
+   COLOUR and TYPE: cream ground, charcoal bands, dusty blue from the logo; Cormorant Garamond + Jost.
+   LAYOUT: centered hero with the word split around the vase, then alternating cream and sand bands. */
+:root{color-scheme:light;--bg:#F3ECDF;--sand:#E9DFCE;--ink:#1C1B1A;--char:#2A2826;--blue:#4F739E;--sky:#A9C0DA;--mute:#5E584F;--line:#E0D5C3}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{margin:0;background:var(--bg);color:var(--ink);font:300 16px/1.6 Jost,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit;text-decoration:none}a:hover{color:var(--blue)}
+.serif{font-family:'Cormorant Garamond',Georgia,serif}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(56px,7vw,104px) max(5vw,16px)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 30px;border-radius:999px;border:1px solid transparent;font:500 15px/1 Jost,sans-serif;letter-spacing:.04em;cursor:pointer;transition:transform .2s,background .2s}
+.btn:hover{transform:translateY(-1px)}
+.dark{background:var(--ink);color:var(--bg)}.dark:hover{background:var(--blue);color:#fff}
+.ghost{background:none;border-color:var(--ink);color:var(--ink)}
+:focus-visible{outline:2px solid var(--blue);outline-offset:3px}
+.kick{margin:0;color:var(--blue);font-weight:500}
+h2{margin:0;font-size:clamp(36px,4.4vw,50px);line-height:1.05;font-weight:500}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<style>
+header{position:sticky;top:0;z-index:20;background:rgba(243,236,223,.95);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:8px 20px;padding:12px max(5vw,16px)}
+.brand{font-size:26px;font-weight:500;letter-spacing:.28em}
+.links{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:15px;font-weight:400}
+.links a{padding:10px 0}
+.icon{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:var(--ink);cursor:pointer;position:relative}
+.count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:var(--blue);color:#fff;font:500 11px/18px Jost;text-align:center;padding:0 4px}
+@media(max-width:640px){.links{order:3;width:100%;justify-content:space-between;gap:0 12px;font-size:14px}}
+</style>
+<header>
+<nav class="wrap" aria-label="Main">
+<a href="#top" class="brand serif">VELQORE</a>
+<div class="links"><a href="#shop">Shop</a><a href="#detail">The making</a><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#film">Film</a></div>
+<button class="icon" id="cartBtn" aria-label="Open basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count" id="count" hidden>0</span></button>
+</nav>
+</header>
+
+<style>
+.hero{background:radial-gradient(ellipse 60% 75% at 69% 52%,rgba(120,100,80,.16),transparent 70%),radial-gradient(ellipse at 50% 50%,rgba(0,0,0,0) 45%,rgba(0,0,0,.5) 100%),linear-gradient(rgba(36,34,32,.45),rgba(36,34,32,.45)),url(leather.jpg) 0 0/300px 300px repeat,var(--char);color:#F4EFE6;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);align-items:center;gap:clamp(32px,6vw,96px);padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.htext{display:flex;flex-direction:column;gap:22px;max-width:480px;justify-self:end}
+.htitle{margin:0;font-size:clamp(52px,6.4vw,84px);line-height:1;font-weight:400}
+.archbox{position:relative;justify-self:start;width:min(400px,100%)}
+.archbox::before{content:"";position:absolute;inset:-16px;border:1px solid rgba(169,192,218,.5);border-radius:999px 999px 14px 14px;pointer-events:none}
+.arch{display:block;width:100%;aspect-ratio:5/7;object-fit:cover;border-radius:999px 999px 8px 8px;animation:rise 1.2s ease-out both}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr)}.htext{justify-self:center;text-align:center;align-items:center}.archbox{justify-self:center;width:min(300px,72vw);order:-1;margin-top:16px}}
+</style>
+<section class="hero" id="top">
+<div class="wrap">
+<div class="htext">
+<p style="margin:0;color:#C9BFAF">Objects for considered homes</p>
+<h1 class="htitle serif">Elevate your space</h1>
+<p style="margin:0;max-width:36ch;color:#D8D0C3;font-size:17px">Sculptural vases and quiet pieces, made to bring calm and character to the rooms you live in.</p>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px"><a href="#shop" class="btn" style="background:#F4EFE6;color:var(--char)">Shop the collection</a><a href="#story" class="btn" style="border-color:rgba(244,239,230,.45);color:#F4EFE6">Our story</a></div>
+</div>
+<div class="archbox"><img class="arch" src="vase.jpg" alt="Sculpted cream vase with flowing ribbed lines"></div>
+</div>
+</section>
+
+<style>
+.split{display:flex;flex-wrap:wrap;gap:clamp(32px,5vw,80px);align-items:center}
+.split>*{flex:1 1 380px}
+.photo{position:relative;background:var(--char);border-radius:8px;overflow:hidden}
+.sig{position:absolute;left:0;bottom:36px;background:#6B1E2E;color:#F4E9DC;padding:8px 26px 8px 22px;font:400 28px/1.2 'Pinyon Script','Cormorant Garamond',cursive;border-radius:0 3px 3px 0;box-shadow:0 8px 20px -8px rgba(0,0,0,.5)}
+.sig::after{content:"";position:absolute;right:-14px;top:0;bottom:0;width:14px;background:#6B1E2E;clip-path:polygon(0 0,100% 0,40% 50%,100% 100%,0 100%)}
+.photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:15px}
+.specs div{background:var(--bg);padding:14px 18px}.specs span{display:block;color:var(--mute)}
+.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}
+.qty button{width:44px;height:46px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink)}
+.qty output{min-width:28px;text-align:center;font-weight:400}
+</style>
+<style>
+.feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center;max-width:1100px}
+.pic{position:relative;max-width:460px;width:100%;justify-self:end;border-radius:24px;overflow:hidden;background:var(--char);box-shadow:0 30px 60px -34px rgba(28,27,26,.55)}
+.pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.pic .sig{top:28px;bottom:auto}
+.price{font:500 26px/1 'Cormorant Garamond',serif}
+dl{display:grid;grid-template-columns:auto minmax(0,1fr);margin:0;border-top:1px solid var(--line)}
+dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(--mute);padding-right:28px}dd{font-weight:400}
+@media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.pic{justify-self:center}}
+</style>
+<section class="band" id="shop">
+<div class="wrap feat">
+<div class="pic"><img src="vase.jpg" alt="The Céleste Vase, full view"><span class="sig">Signature Piece</span></div>
+<div style="display:flex;flex-direction:column;gap:22px">
+<h2 class="serif" style="font-size:clamp(40px,4.6vw,56px);font-weight:400">The Céleste Vase</h2>
+<p class="price" style="margin:0">[Your price]</p>
+<p style="margin:0;max-width:40ch;font-size:17px">A wide, settled base rises into a slender neck. Fine ribs turn as they climb, so the surface changes with the light through the day.</p>
+<dl><dt>Finish</dt><dd>Matte cream</dd><dt>Size</dt><dd>[Height x width]</dd><dt>Material</dt><dd>[Material]</dd><dt>Care</dt><dd>Wipe with a soft, dry cloth</dd></dl>
+<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+<div class="qty"><button id="minus" aria-label="Fewer">−</button><output id="qty">1</output><button id="plus" aria-label="More">+</button></div>
+<button class="btn dark" data-add="The Céleste Vase" id="addMain">Add to basket</button>
+</div>
+<p style="margin:0;font-size:13px;color:var(--mute)">Text in square brackets is a placeholder to fill in.</p>
+</div>
+</div>
+</section>
+
+<style>
+.detail{background:url(texture.png) repeat,var(--char);color:#F4EFE6}
+.crops{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(10px,1.4vw,20px);margin-top:44px}
+.crop{margin:0}
+.crop div{aspect-ratio:3/4;background:#3A0E18 url(vase-burgundy.jpg) no-repeat;background-size:280%;border-radius:12px}
+.crop figcaption{margin-top:14px;color:#C9BFAF;font-size:15px;max-width:30ch}
+.crop b{display:block;color:#F4EFE6;font:500 24px/1.2 'Cormorant Garamond',serif;margin-bottom:2px}
+@media(max-width:700px){.crops{grid-template-columns:minmax(0,1fr)}.crop div{aspect-ratio:16/10}}
+</style>
+<section class="band detail" id="detail">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:20px">
+<h2 class="serif" style="max-width:16ch;font-weight:400">Shaped by a single, turning line</h2>
+<p style="margin:0;max-width:42ch;color:#D8D0C3">Look closer and the vase is one continuous movement, from the narrow lip to the wide, grounded base.</p>
+</div>
+<div class="crops">
+<figure class="crop"><div style="background-position:50% 40%" role="img" aria-label="Close-up of the vase neck"></div><figcaption><b>The neck</b>Straight, fine ribs, close together.</figcaption></figure>
+<figure class="crop"><div style="background-position:50% 62%" role="img" aria-label="Close-up of the ribs turning on the shoulder"></div><figcaption><b>The turn</b>The ribs lean and curve across the shoulder.</figcaption></figure>
+<figure class="crop"><div style="background-position:20% 80%" role="img" aria-label="Close-up of the wide base"></div><figcaption><b>The base</b>Wide and low, so it sits steady on any surface.</figcaption></figure>
+</div>
+</div>
+</section>
+
+<style>
+.coll{background:var(--sand)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr));gap:32px 24px}
+.card{display:flex;flex-direction:column;gap:10px}
+.thumb{aspect-ratio:3/4;border-radius:8px;overflow:hidden;background:var(--char);display:grid;place-items:center;color:var(--mute);font-size:14px}
+.thumb img{width:100%;height:100%;object-fit:cover;transition:transform .5s}.card:hover .thumb img{transform:scale(1.04)}
+.empty{background:#DCD4C6}.empty.b{background:#D3DCE6}
+.row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
+.row b{font:500 22px/1.2 'Cormorant Garamond',serif}.row span{white-space:nowrap}
+.add{align-self:flex-start;background:none;border:0;border-bottom:1px solid currentColor;padding:8px 0;font:400 15px Jost;color:var(--ink);cursor:pointer}
+</style>
+<section class="band coll" id="collection">
+<div class="wrap">
+<div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:16px;margin-bottom:40px">
+<h2 class="serif">The collection</h2>
+<p style="margin:0;color:var(--mute);font-size:14px">Images of Valeria, Vesper, Maison Noir Ripple, Lumière and Velour are concept renders.</p>
+</div>
+<div class="grid" id="grid"></div>
+</div>
+</section>
+
+<style>
+.logo{width:100%;max-width:520px;display:block;margin-inline:auto;border-radius:8px;mix-blend-mode:multiply}
+.values{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:32px;padding:48px max(5vw,16px);border-block:1px solid var(--line)}
+.values>div{display:flex;gap:16px;align-items:flex-start}
+.values b{display:block;font:600 22px/1.2 'Cormorant Garamond',serif}.values p{margin:2px 0 0;color:var(--mute)}
+</style>
+<section class="band" id="story">
+<div class="wrap split">
+<img class="logo" src="logo.jpg" alt="Velqore logo: VQ monogram with blue botanical line art">
+<div style="display:flex;flex-direction:column;gap:20px">
+<p class="kick">Our story</p>
+<h2 class="serif">Made for rooms that feel like you</h2>
+<p style="margin:0;max-width:52ch;font-size:17px">Velqore began with a simple idea: the objects around us shape how a space feels. We choose pieces with gentle forms, natural tones and fine detail, so each one settles into your home and quietly lifts it.</p>
+<p style="margin:0;max-width:52ch;font-size:17px;color:var(--mute)">[Add a line about who you are, where you are based, and how your pieces are made.]</p>
+</div>
+</div>
+</section>
+<div class="values wrap">
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c3 4 3 14 0 18M12 3c-3 4-3 14 0 18M4 12h16"/></svg><div><b>Thoughtful design</b><p>Forms chosen to last beyond trends.</p></div></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg><div><b>Careful delivery</b><p>[Your shipping details]</p></div></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg><div><b>Easy returns</b><p>[Your returns policy]</p></div></div>
+</div>
+
+<style>
+.film{background:var(--bg);text-align:center}
+.film .frame{max-width:1100px;margin:0 auto;border-radius:18px;overflow:hidden;background:var(--char);box-shadow:0 40px 80px -40px rgba(28,27,26,.55);aspect-ratio:16/9}
+.film video{display:block;width:100%;height:100%;object-fit:cover}
+</style>
+<section class="band film" id="film" aria-label="Velqore brand film">
+<div class="frame"><video src="velqore-film.mp4" poster="film-poster.jpg" controls playsinline muted loop autoplay preload="metadata" aria-label="Velqore brand film"></video></div>
+</section>
+
+<style>
+footer{background:url(texture.png) repeat,var(--char);color:#D8D0C3;padding:56px max(5vw,16px) 32px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:32px}
+.cols div{display:flex;flex-direction:column;gap:6px}.cols b{color:#F4EFE6;font-weight:500}
+.cols a:hover{color:var(--sky)}
+</style>
+<footer>
+<div class="wrap cols">
+<div style="gap:0"><span class="serif" style="font-size:26px;line-height:1.1;letter-spacing:.28em;color:#F4EFE6">VELQORE</span><span class="serif" style="font-size:19px;line-height:1.2;font-style:italic;color:var(--sky)">Elevate your space</span></div>
+<div><b>Shop</b><a href="#shop">Vases</a><a href="#collection">All pieces</a></div>
+<div><b>Help</b><a href="#story">Shipping</a><a href="#story">Returns</a><a href="#contact">Contact us</a></div>
+<div id="contact"><b>Get in touch</b><span>[your@email.com]</span><span>[Instagram handle]</span></div>
+</div>
+<div class="wrap" style="margin-top:40px;padding-top:20px;border-top:1px solid #45413C;font-size:14px;color:#A79F92">© 2026 Velqore. All rights reserved.</div>
+</footer>
+
+<style>
+.scrim{position:fixed;inset:0;background:rgba(28,27,26,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
+.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:41;transform:translateX(100%);transition:transform .35s ease;display:flex;flex-direction:column;padding:24px}
+.open .scrim{opacity:1;pointer-events:auto}.open .drawer{transform:none}
+.line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
+.line button{background:none;border:0;color:var(--mute);cursor:pointer;min-height:44px;font:14px Jost}
+.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;z-index:50;transition:transform .3s,visibility .3s;font-weight:400;visibility:hidden}
+.toast.show{transform:translate(-50%,0);visibility:visible}
+</style>
+<div class="scrim" id="scrim"></div>
+<aside class="drawer" id="drawer" aria-label="Basket">
+<div style="display:flex;justify-content:space-between;align-items:center">
+<h2 class="serif" style="font-size:32px">Your basket</h2>
+<button class="icon" id="closeBtn" aria-label="Close basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+</div>
+<div id="lines" style="flex:1;overflow:auto;margin-top:12px"></div>
+<p style="font-size:13px;color:var(--mute)">Checkout is not connected yet. This basket is a preview.</p>
+<button class="btn dark" id="checkout">Continue to checkout</button>
+</aside>
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+{
+const items=[
+ {name:'The Céleste Vase',img:'vase.jpg'},
+ {name:'Valeria',img:'valeria.jpg'},
+ {name:'Vesper',img:'vesper.jpg'},
+ {name:'Maison Noir Ripple',img:'maison-noir-ripple.jpg'},
+ {name:'Lumière',img:'lumiere.jpg'},
+ {name:'Velour',img:'velour.jpg'}
+];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const grid=document.getElementById('grid');
+grid.innerHTML=items.map(p=>`<div class="card">
+<div class="thumb ${p.cls||''}">${p.img?`<img src="${p.img}" alt="${esc(p.name)}">`:'Product photo'}</div>
+<div class="row"><b>${esc(p.name)}</b><span>[Price]</span></div>
+${p.img?`<button class="add" data-add="${esc(p.name)}">Add to basket</button>`:''}
+</div>`).join('');
+
+let cart={};
+try{cart=JSON.parse(localStorage.getItem('velqore-cart'))||{}}catch(e){}
+let qty=1;
+const $=id=>document.getElementById(id);
+const save=()=>{try{localStorage.setItem('velqore-cart',JSON.stringify(cart))}catch(e){}};
+const render=()=>{
+ const n=Object.values(cart).reduce((a,b)=>a+b,0);
+ $('count').textContent=n;$('count').hidden=!n;
+ $('cartBtn').setAttribute('aria-label','Open basket, '+n+' items');
+ $('lines').innerHTML=n?Object.entries(cart).map(([k,v])=>`<div class="line"><span><span class="serif" style="font-size:20px;font-weight:500">${esc(k)}</span><br><span style="color:var(--mute)">Quantity ${v}</span></span><button data-rm="${esc(k)}">Remove</button></div>`).join('')
+ :'<p style="color:var(--mute)">Your basket is empty.</p>';
+};
+let tt;
+const toast=m=>{$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),2200)};
+const setOpen=o=>document.body.classList.toggle('open',o);
+
+$('plus').onclick=()=>{qty=Math.min(9,qty+1);$('qty').textContent=qty};
+$('minus').onclick=()=>{qty=Math.max(1,qty-1);$('qty').textContent=qty};
+document.addEventListener('click',e=>{
+ const a=e.target.closest('[data-add]');
+ if(a){const k=a.dataset.add,n=a.id==='addMain'?qty:1;cart[k]=(cart[k]||0)+n;save();render();toast('Added to your basket')}
+ const r=e.target.closest('[data-rm]');
+ if(r){delete cart[r.dataset.rm];save();render()}
+});
+$('cartBtn').onclick=()=>setOpen(true);
+$('closeBtn').onclick=()=>setOpen(false);
+$('scrim').onclick=()=>setOpen(false);
+document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
+$('checkout').onclick=()=>toast('Checkout is not connected yet');
+
+render();
+}
+</script>
+</body>
+</html>
