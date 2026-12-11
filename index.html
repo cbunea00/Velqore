@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Velqore</title>
-<meta name="claude:search" content="A home page for Velqore, a home decor brand selling sculptural vases. Visitors browse a featured vase, close-up details of the vase, a product collection, the brand story and a short brand film, and can add pieces to a basket. Cream, charcoal and dusty blue with an elegant serif, like a boutique online shop.">
+<meta name="claude:search" content="A home page for Velqore, a home decor brand of sculptural vases, presented like a gallery. Visitors see a signature vase, close-up details, a collection whose pieces open into a larger view with a short description, the brand story a short brand film and a WhatsApp contact. Cream, charcoal and dusty blue with an elegant serif, like a gallery or exhibition site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
@@ -38,15 +38,13 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .brand{font-size:26px;font-weight:500;letter-spacing:.28em}
 .links{display:flex;flex-wrap:wrap;gap:4px 26px;font-size:15px;font-weight:400}
 .links a{padding:10px 0}
-.icon{width:44px;height:44px;display:grid;place-items:center;background:none;border:0;color:var(--ink);cursor:pointer;position:relative}
-.count{position:absolute;top:4px;right:2px;min-width:18px;height:18px;border-radius:9px;background:var(--blue);color:#fff;font:500 11px/18px Jost;text-align:center;padding:0 4px}
 @media(max-width:640px){.links{order:3;width:100%;justify-content:space-between;gap:0 12px;font-size:14px}}
 </style>
 <header>
 <nav class="wrap" aria-label="Main">
 <a href="#top" class="brand serif">VELQORE</a>
-<div class="links"><a href="#shop">Shop</a><a href="#detail">The making</a><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#film">Film</a></div>
-<button class="icon" id="cartBtn" aria-label="Open basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M5 8h14l-1.2 12H6.2z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><span class="count" id="count" hidden>0</span></button>
+<div class="links"><a href="#shop">Signature</a><a href="#detail">The making</a><a href="#collection">Collection</a><a href="#story">Our story</a><a href="#film">Film</a><a href="#contact">Contact</a></div>
+
 </nav>
 </header>
 
@@ -67,7 +65,7 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 <p style="margin:0;color:#C9BFAF">Objects for considered homes</p>
 <h1 class="htitle serif">Elevate your space</h1>
 <p style="margin:0;max-width:36ch;color:#D8D0C3;font-size:17px">Sculptural vases and quiet pieces, made to bring calm and character to the rooms you live in.</p>
-<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px"><a href="#shop" class="btn" style="background:#F4EFE6;color:var(--char)">Shop the collection</a><a href="#story" class="btn" style="border-color:rgba(244,239,230,.45);color:#F4EFE6">Our story</a></div>
+<div style="display:flex;flex-wrap:wrap;gap:12px;margin-top:6px"><a href="#collection" class="btn" style="background:#F4EFE6;color:var(--char)">View the collection</a><a href="#story" class="btn" style="border-color:rgba(244,239,230,.45);color:#F4EFE6">Our story</a></div>
 </div>
 <div class="archbox"><img class="arch" src="vase.jpg" alt="Sculpted cream vase with flowing ribbed lines"></div>
 </div>
@@ -82,16 +80,12 @@ nav{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between
 .photo img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .specs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);border-radius:8px;overflow:hidden;font-size:15px}
 .specs div{background:var(--bg);padding:14px 18px}.specs span{display:block;color:var(--mute)}
-.qty{display:inline-flex;align-items:center;border:1px solid var(--line);border-radius:999px}
-.qty button{width:44px;height:46px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--ink)}
-.qty output{min-width:28px;text-align:center;font-weight:400}
 </style>
 <style>
 .feat{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(32px,6vw,96px);align-items:center;max-width:1100px}
 .pic{position:relative;max-width:460px;width:100%;justify-self:end;border-radius:24px;overflow:hidden;background:var(--char);box-shadow:0 30px 60px -34px rgba(28,27,26,.55)}
 .pic img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
 .pic .sig{top:28px;bottom:auto}
-.price{font:500 26px/1 'Cormorant Garamond',serif}
 dl{display:grid;grid-template-columns:auto minmax(0,1fr);margin:0;border-top:1px solid var(--line)}
 dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(--mute);padding-right:28px}dd{font-weight:400}
 @media(max-width:820px){.feat{grid-template-columns:minmax(0,1fr)}.pic{justify-self:center}}
@@ -101,13 +95,9 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(-
 <div class="pic"><img src="vase.jpg" alt="The Céleste Vase, full view"><span class="sig">Signature Piece</span></div>
 <div style="display:flex;flex-direction:column;gap:22px">
 <h2 class="serif" style="font-size:clamp(40px,4.6vw,56px);font-weight:400">The Céleste Vase</h2>
-<p class="price" style="margin:0">[Your price]</p>
 <p style="margin:0;max-width:40ch;font-size:17px">A wide, settled base rises into a slender neck. Fine ribs turn as they climb, so the surface changes with the light through the day.</p>
 <dl><dt>Finish</dt><dd>Matte cream</dd><dt>Size</dt><dd>[Height x width]</dd><dt>Material</dt><dd>[Material]</dd><dt>Care</dt><dd>Wipe with a soft, dry cloth</dd></dl>
-<div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
-<div class="qty"><button id="minus" aria-label="Fewer">−</button><output id="qty">1</output><button id="plus" aria-label="More">+</button></div>
-<button class="btn dark" data-add="The Céleste Vase" id="addMain">Add to basket</button>
-</div>
+<div style="display:flex;flex-wrap:wrap;gap:12px"><a href="#collection" class="btn dark">See the collection</a><a href="#film" class="btn ghost">Watch the film</a></div>
 <p style="margin:0;font-size:13px;color:var(--mute)">Text in square brackets is a placeholder to fill in.</p>
 </div>
 </div>
@@ -145,7 +135,6 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(-
 .empty{background:#DCD4C6}.empty.b{background:#D3DCE6}
 .row{display:flex;justify-content:space-between;gap:8px;align-items:baseline}
 .row b{font:500 22px/1.2 'Cormorant Garamond',serif}.row span{white-space:nowrap}
-.add{align-self:flex-start;background:none;border:0;border-bottom:1px solid currentColor;padding:8px 0;font:400 15px Jost;color:var(--ink);cursor:pointer}
 </style>
 <section class="band coll" id="collection">
 <div class="wrap">
@@ -176,8 +165,8 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(-
 </section>
 <div class="values wrap">
 <div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3c3 4 3 14 0 18M12 3c-3 4-3 14 0 18M4 12h16"/></svg><div><b>Thoughtful design</b><p>Forms chosen to last beyond trends.</p></div></div>
-<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M3 7h13v10H3zM16 10h3l2 3v4h-5"/><circle cx="7" cy="18" r="1.6"/><circle cx="18" cy="18" r="1.6"/></svg><div><b>Careful delivery</b><p>[Your shipping details]</p></div></div>
-<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M4 12a8 8 0 1 0 2.3-5.6M4 4v4h4"/></svg><div><b>Easy returns</b><p>[Your returns policy]</p></div></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M12 3v18M7 7c3 2 7 2 10 0M6 12c4 2 8 2 12 0M7 17c3 2 7 2 10 0"/></svg><div><b>One turning line</b><p>Ribs that change with the light through the day.</p></div></div>
+<div><svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#4F739E" stroke-width="1.4" aria-hidden="true"><path d="M4 20h16M6 20V10l6-5 6 5v10"/></svg><div><b>Made for real rooms</b><p>Pieces to live with, not only to look at.</p></div></div>
 </div>
 
 <style>
@@ -190,6 +179,19 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(-
 </section>
 
 <style>
+.contact{background:url(texture.png) repeat,var(--char);color:#F4EFE6;text-align:center}
+.wa{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;background:#F4EFE6;color:var(--char);font:500 16px/1 Jost,sans-serif;letter-spacing:.03em}
+.wa:hover{background:#fff;color:var(--char)}
+</style>
+<section class="band contact" id="contact">
+<div style="max-width:620px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px">
+<h2 class="serif" style="font-weight:400">Contact us</h2>
+<p style="margin:0;color:#D8D0C3;font-size:17px">A question about a piece, or would you like to see one in person? Send us a message on WhatsApp and we will get back to you.</p>
+<a class="wa wa-link" href="https://wa.me/" target="_blank" rel="noopener" data-msg="Hello Velqore, I would like to know more about your pieces."><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.7-3.7-7.3-7.3l1.6-.4.8 1.8z"/></svg>Message us on WhatsApp</a>
+</div>
+</section>
+
+<style>
 footer{background:url(texture.png) repeat,var(--char);color:#D8D0C3;padding:56px max(5vw,16px) 32px}
 .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:32px}
 .cols div{display:flex;flex-direction:column;gap:6px}.cols b{color:#F4EFE6;font-weight:500}
@@ -198,83 +200,94 @@ footer{background:url(texture.png) repeat,var(--char);color:#D8D0C3;padding:56px
 <footer>
 <div class="wrap cols">
 <div style="gap:0"><span class="serif" style="font-size:26px;line-height:1.1;letter-spacing:.28em;color:#F4EFE6">VELQORE</span><span class="serif" style="font-size:19px;line-height:1.2;font-style:italic;color:var(--sky)">Elevate your space</span></div>
-<div><b>Shop</b><a href="#shop">Vases</a><a href="#collection">All pieces</a></div>
-<div><b>Help</b><a href="#story">Shipping</a><a href="#story">Returns</a><a href="#contact">Contact us</a></div>
-<div id="contact"><b>Get in touch</b><span>[your@email.com]</span><span>[Instagram handle]</span></div>
+<div><b>Explore</b><a href="#shop">The Céleste Vase</a><a href="#collection">The collection</a><a href="#film">The film</a></div>
+<div><b>Get in touch</b><a class="wa-link" href="https://wa.me/" target="_blank" rel="noopener" data-msg="Hello Velqore, I would like to know more about your pieces.">WhatsApp</a><span>[your@email.com]</span><span>[Instagram handle]</span></div>
 </div>
 <div class="wrap" style="margin-top:40px;padding-top:20px;border-top:1px solid #45413C;font-size:14px;color:#A79F92">© 2026 Velqore. All rights reserved.</div>
 </footer>
 
+
+
 <style>
-.scrim{position:fixed;inset:0;background:rgba(28,27,26,.45);z-index:40;opacity:0;pointer-events:none;transition:opacity .3s}
-.drawer{position:fixed;top:0;right:0;bottom:0;width:min(400px,100%);background:var(--bg);z-index:41;transform:translateX(100%);transition:transform .35s ease;display:flex;flex-direction:column;padding:24px}
-.open .scrim{opacity:1;pointer-events:auto}.open .drawer{transform:none}
-.line{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0;border-bottom:1px solid var(--line)}
-.line button{background:none;border:0;color:var(--mute);cursor:pointer;min-height:44px;font:14px Jost}
-.toast{position:fixed;left:50%;bottom:24px;transform:translate(-50%,120px);background:var(--ink);color:var(--bg);padding:12px 22px;border-radius:999px;z-index:50;transition:transform .3s,visibility .3s;font-weight:400;visibility:hidden}
-.toast.show{transform:translate(-50%,0);visibility:visible}
+.piece{display:flex;flex-direction:column;gap:10px;padding:0;border:0;background:none;text-align:left;cursor:pointer;color:inherit;font:inherit}
+.piece .thumb img{transition:transform .6s ease}.piece:hover .thumb img,.piece:focus-visible .thumb img{transform:scale(1.04)}
+.cap{display:flex;flex-direction:column;gap:4px}.cap .num{color:var(--blue);font:500 13px/1 Jost,sans-serif;letter-spacing:.08em;margin-bottom:2px}.cap b{font-size:24px;font-weight:500;line-height:1.2}.cap span{color:var(--mute);font-size:15px;max-width:34ch}
+.cap .more{margin-top:6px;color:var(--ink);font-size:14px;border-bottom:1px solid currentColor;align-self:flex-start;padding-bottom:2px}
+.lb{position:fixed;inset:0;z-index:60;background:rgba(28,27,26,.72);display:grid;place-items:center;padding:20px;opacity:0;transition:opacity .3s}
+.lb.on{opacity:1}.lb[hidden]{display:none}
+.lb-card{background:var(--bg);border-radius:18px;max-width:1000px;width:100%;max-height:calc(100vh - 40px);overflow:auto;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);transform:translateY(16px);transition:transform .35s ease}
+.lb.on .lb-card{transform:none}
+.lb-pic{background:var(--char);min-height:360px}.lb-pic img{width:100%;height:100%;object-fit:cover;display:block;aspect-ratio:4/5}
+.lb-body{padding:clamp(24px,4vw,48px);display:flex;flex-direction:column;gap:18px}
+.lb-top{display:flex;justify-content:space-between;align-items:center;color:var(--mute);font-size:14px}
+.lb-x,.lb-nav button{width:44px;height:44px;border-radius:50%;border:1px solid var(--line);background:none;cursor:pointer;color:var(--ink);display:grid;place-items:center}
+.lb-x:hover,.lb-nav button:hover{border-color:var(--ink)}
+.lb-nav{display:flex;gap:10px;margin-top:auto}
+@media(max-width:720px){.lb-card{grid-template-columns:minmax(0,1fr)}.lb-pic img{aspect-ratio:1/1}.lb-pic{min-height:0}}
 </style>
-<div class="scrim" id="scrim"></div>
-<aside class="drawer" id="drawer" aria-label="Basket">
-<div style="display:flex;justify-content:space-between;align-items:center">
-<h2 class="serif" style="font-size:32px">Your basket</h2>
-<button class="icon" id="closeBtn" aria-label="Close basket"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-</div>
-<div id="lines" style="flex:1;overflow:auto;margin-top:12px"></div>
-<p style="font-size:13px;color:var(--mute)">Checkout is not connected yet. This basket is a preview.</p>
-<button class="btn dark" id="checkout">Continue to checkout</button>
-</aside>
-<div class="toast" id="toast" role="status"></div>
+<div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-labelledby="lbName">
+<div class="lb-card">
+<div class="lb-pic"><img id="lbImg" src="vase.jpg" alt=""></div>
+<div class="lb-body">
+<div class="lb-top"><span id="lbCount">No. 01</span><button class="lb-x" id="lbClose" aria-label="Close"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button></div>
+<h2 class="serif" id="lbName" style="font-size:clamp(36px,4vw,48px);font-weight:400">The Céleste Vase</h2>
+<p id="lbDesc" style="margin:0;font-size:17px;max-width:44ch"></p>
+<dl style="margin:0"><dt>Colour</dt><dd id="lbColour"></dd><dt>Form</dt><dd id="lbForm"></dd><dt>Size</dt><dd id="lbSize"></dd></dl>
+<a class="btn dark wa-link" id="lbAsk" href="https://wa.me/" target="_blank" rel="noopener" style="align-self:flex-start">Ask about this piece on WhatsApp</a>
+<div class="lb-nav"><button id="lbPrev" aria-label="Previous piece"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="lbNext" aria-label="Next piece"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
+</div></div></div>
 
 <script>
 {
 const items=[
- {name:'The Céleste Vase',img:'vase.jpg'},
- {name:'Valeria',img:'valeria.jpg'},
- {name:'Vesper',img:'vesper.jpg'},
- {name:'Maison Noir Ripple',img:'maison-noir-ripple.jpg'},
- {name:'Lumière',img:'lumiere.jpg'},
- {name:'Velour',img:'velour.jpg'}
+ {name:'The Céleste Vase',img:'vase.jpg',note:'A wide, settled base and a slender neck, with fine turning ribs.',
+  desc:'Our signature piece. A low, generous base rises into a narrow neck, and every rib turns a little as it climbs, so the surface shifts as the light moves across the room.',
+  colour:'Matte cream',form:'Wide base, slender neck',size:'[Height x width]'},
+ {name:'Valeria',img:'valeria.jpg',note:'Opens like a flower, its ribs spiralling up in dusty blue.',
+  desc:'Wide at the foot and wide at the lip, with a slim waist between, Valeria opens like a flower in bloom. Its ribs spiral all the way up and end in a soft, petal-like rim.',
+  colour:'Dusty blue',form:'Hourglass bloom, wavy rim',size:'[Height x width]'},
+ {name:'Vesper',img:'vesper.jpg',note:'A rounded teardrop, shaded from indigo to violet.',
+  desc:'Named for the evening. A full, rounded body narrows to a fine neck, and its colour deepens from violet at the top to indigo at the base, like the sky just after sunset.',
+  colour:'Indigo to violet',form:'Rounded teardrop',size:'[Height x width]'},
+ {name:'Maison Noir Ripple',img:'maison-noir-ripple.jpg',note:'Matte black, with concentric ripple ridges.',
+  desc:'A quiet, architectural piece in matte black. Even ridges circle the whole body like ripples on still water, catching only the edge of the light.',
+  colour:'Matte black',form:'Round body, ringed ridges',size:'[Height x width]'},
+ {name:'Lumière',img:'lumiere.jpg',note:'Cream and ribbed, made for warm light.',
+  desc:'Made to be placed where the light falls. Deep vertical ribs run from shoulder to foot, so a warm lamp or a low sun draws long, soft stripes of shadow across it.',
+  colour:'Warm cream',form:'Full body, short neck',size:'[Height x width]'},
+ {name:'Velour',img:'velour.jpg',note:'Soft dusty rose, finely ribbed, with a velvety finish.',
+  desc:'A simple bottle shape in soft dusty rose, covered in fine vertical ribs that read almost like velvet. Lovely on its own, or with a few dried stems.',
+  colour:'Dusty rose',form:'Bottle, fine ribs',size:'[Height x width]'}
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const grid=document.getElementById('grid');
-grid.innerHTML=items.map(p=>`<div class="card">
-<div class="thumb ${p.cls||''}">${p.img?`<img src="${p.img}" alt="${esc(p.name)}">`:'Product photo'}</div>
-<div class="row"><b>${esc(p.name)}</b><span>[Price]</span></div>
-${p.img?`<button class="add" data-add="${esc(p.name)}">Add to basket</button>`:''}
-</div>`).join('');
-
-let cart={};
-try{cart=JSON.parse(localStorage.getItem('velqore-cart'))||{}}catch(e){}
-let qty=1;
 const $=id=>document.getElementById(id);
-const save=()=>{try{localStorage.setItem('velqore-cart',JSON.stringify(cart))}catch(e){}};
-const render=()=>{
- const n=Object.values(cart).reduce((a,b)=>a+b,0);
- $('count').textContent=n;$('count').hidden=!n;
- $('cartBtn').setAttribute('aria-label','Open basket, '+n+' items');
- $('lines').innerHTML=n?Object.entries(cart).map(([k,v])=>`<div class="line"><span><span class="serif" style="font-size:20px;font-weight:500">${esc(k)}</span><br><span style="color:var(--mute)">Quantity ${v}</span></span><button data-rm="${esc(k)}">Remove</button></div>`).join('')
- :'<p style="color:var(--mute)">Your basket is empty.</p>';
+// Your WhatsApp number in international form, digits only, e.g. 35799123456. Leave empty until you have it.
+const WHATSAPP='35799043243';
+const num=i=>'No. '+String(i+1).padStart(2,'0');
+const wa=msg=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);
+document.querySelectorAll('.wa-link').forEach(a=>{if(a.dataset.msg)a.href=wa(a.dataset.msg)});
+
+$('grid').innerHTML=items.map((p,i)=>`<button type="button" class="card piece" data-i="${i}" aria-label="Open ${esc(p.name)}">
+<div class="thumb"><img src="${p.img}" alt="${esc(p.name)}"></div>
+<span class="cap"><span class="num">${num(i)}</span><b class="serif">${esc(p.name)}</b><span>${esc(p.note)}</span><span class="more">View piece</span></span>
+</button>`).join('');
+let cur=0,lastFocus=null;
+const show=i=>{
+ cur=(i+items.length)%items.length;const p=items[cur];
+ $('lbImg').src=p.img;$('lbImg').alt=p.name;
+ $('lbName').textContent=p.name;$('lbDesc').textContent=p.desc;
+ $('lbColour').textContent=p.colour;$('lbForm').textContent=p.form;$('lbSize').textContent=p.size;
+ $('lbCount').textContent=num(cur)+' of '+String(items.length).padStart(2,'0');
+ $('lbAsk').href=wa('Hello Velqore, I would like to know more about '+p.name+' ('+num(cur)+').');
 };
-let tt;
-const toast=m=>{$('toast').textContent=m;$('toast').classList.add('show');clearTimeout(tt);tt=setTimeout(()=>$('toast').classList.remove('show'),2200)};
-const setOpen=o=>document.body.classList.toggle('open',o);
-
-$('plus').onclick=()=>{qty=Math.min(9,qty+1);$('qty').textContent=qty};
-$('minus').onclick=()=>{qty=Math.max(1,qty-1);$('qty').textContent=qty};
-document.addEventListener('click',e=>{
- const a=e.target.closest('[data-add]');
- if(a){const k=a.dataset.add,n=a.id==='addMain'?qty:1;cart[k]=(cart[k]||0)+n;save();render();toast('Added to your basket')}
- const r=e.target.closest('[data-rm]');
- if(r){delete cart[r.dataset.rm];save();render()}
-});
-$('cartBtn').onclick=()=>setOpen(true);
-$('closeBtn').onclick=()=>setOpen(false);
-$('scrim').onclick=()=>setOpen(false);
-document.addEventListener('keydown',e=>{if(e.key==='Escape')setOpen(false)});
-$('checkout').onclick=()=>toast('Checkout is not connected yet');
-
-render();
+const open=i=>{lastFocus=document.activeElement;show(i);$('lb').hidden=false;requestAnimationFrame(()=>$('lb').classList.add('on'));document.body.style.overflow='hidden';$('lbClose').focus();};
+const close=()=>{$('lb').classList.remove('on');document.body.style.overflow='';setTimeout(()=>{$('lb').hidden=true},300);if(lastFocus)lastFocus.focus();};
+$('grid').addEventListener('click',e=>{const c=e.target.closest('.piece');if(c)open(+c.dataset.i)});
+$('lbClose').onclick=close;
+$('lbPrev').onclick=()=>show(cur-1);
+$('lbNext').onclick=()=>show(cur+1);
+$('lb').addEventListener('click',e=>{if(e.target===$('lb'))close()});
+document.addEventListener('keydown',e=>{if($('lb').hidden)return;if(e.key==='Escape')close();if(e.key==='ArrowLeft')show(cur-1);if(e.key==='ArrowRight')show(cur+1);});
 }
 </script>
 </body>

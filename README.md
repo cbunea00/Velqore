@@ -1,6 +1,6 @@
 # Velqore website
 
-Home page for Velqore, a home decor brand of sculptural vases.
+Home page for Velqore, a home decor brand of sculptural vases. The site is a gallery: visitors browse the signature vase and the numbered collection (each piece opens into a detail view), and get in touch through WhatsApp. There is no shop.
 
 ## What's here
 
@@ -17,6 +17,10 @@ Open `index.html` in a browser. No build step is needed. Fonts load from Google 
 
 ## Still to do
 
-- Fill in prices and details shown in square brackets
+- Fill in the details shown in square brackets (sizes, material, email, Instagram)
+- Sizes: edit `size:'...'` for each piece in the `items` list in the script, and the Size row in the featured section
 - Swap the concept renders for real product photos
-- Connect a checkout (the basket is a front-end preview only)
+
+## Contact
+
+The WhatsApp number is set in `const WHATSAPP` in the script in `index.html`. The contact section, the footer link and each piece's "Ask about this piece" button open a WhatsApp chat with a draft message.
