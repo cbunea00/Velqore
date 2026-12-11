@@ -8,6 +8,7 @@ Home page for Velqore, a home decor brand of sculptural vases. The site is a gal
 - `vase.jpg`, `vase-burgundy.jpg`: product photos of The Céleste Vase
 - `valeria.jpg`, `vesper.jpg`, `maison-noir-ripple.jpg`, `lumiere.jpg`, `velour.jpg`: concept renders for the collection (replace with real product photos before launch)
 - `logo.jpg`: the Velqore logo
+- `favicon.ico`, `favicon.png`, `apple-touch-icon.png`: browser tab and home screen icons, cropped from the VQ monogram in the logo
 - `leather.jpg`, `texture.png`: background textures for the dark sections
 - `velqore-film.mp4`, `film-poster.jpg`: the 30 second brand film and its poster frame
 
