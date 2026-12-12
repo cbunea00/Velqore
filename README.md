@@ -18,7 +18,7 @@ Open `index.html` in a browser. No build step is needed. Fonts load from Google 
 
 ## Still to do
 
-- Fill in the details shown in square brackets (sizes, material, Instagram)
+- Fill in the details shown in square brackets (sizes, material)
 - Sizes: edit `size:'...'` for each piece in the `items` list in the script, and the Size row in the featured section
 - Swap the concept renders for real product photos
 
