@@ -7,7 +7,7 @@
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="claude:search" content="A home page for Velqore, a home decor brand of sculptural vases, presented like a gallery. Visitors see a signature vase, close-up details, a collection whose pieces open into a larger view with a short description, the brand story a short brand film and a WhatsApp contact. Cream, charcoal and dusty blue with an elegant serif, like a gallery or exhibition site.">
+<meta name="claude:search" content="A home page for Velqore, a home decor brand of sculptural vases, presented like a gallery. Visitors see a signature vase, close-up details, a collection whose pieces open into a larger view with a short description, the brand story a short brand film and an email contact. Cream, charcoal and dusty blue with an elegant serif, like a gallery or exhibition site.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Jost:wght@300;400;500&family=Pinyon+Script&display=swap" rel="stylesheet">
 <style>
@@ -183,14 +183,15 @@ dt,dd{margin:0;padding:12px 0;border-bottom:1px solid var(--line)}dt{color:var(-
 
 <style>
 .contact{background:url(texture.png) repeat,var(--char);color:#F4EFE6;text-align:center}
-.wa{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;background:#F4EFE6;color:var(--char);font:500 16px/1 Jost,sans-serif;letter-spacing:.03em}
-.wa:hover{background:#fff;color:var(--char)}
+.mail{display:inline-flex;align-items:center;gap:12px;min-height:54px;padding:0 30px;border-radius:999px;background:#F4EFE6;color:var(--char);font:500 16px/1 Jost,sans-serif;letter-spacing:.03em}
+.mail:hover{background:#fff;color:var(--char)}
 </style>
 <section class="band contact" id="contact">
 <div style="max-width:620px;margin:0 auto;display:flex;flex-direction:column;align-items:center;gap:16px">
 <h2 class="serif" style="font-weight:400">Contact us</h2>
-<p style="margin:0;color:#D8D0C3;font-size:17px">A question about a piece, or would you like to see one in person? Send us a message on WhatsApp and we will get back to you.</p>
-<a class="wa wa-link" href="https://wa.me/" target="_blank" rel="noopener" data-msg="Hello Velqore, I would like to know more about your pieces."><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M4 20l1.3-3.9A8 8 0 1 1 8 19z"/><path d="M9 9.5c.3 2 2.5 4.2 4.5 4.5l1.2-1.2 1.8.8-.4 1.6c-3.6.4-7.7-3.7-7.3-7.3l1.6-.4.8 1.8z"/></svg>Message us on WhatsApp</a>
+<p style="margin:0;color:#D8D0C3;font-size:17px">A question about a piece, or would you like to see one in person? Send us an email and we will get back to you.</p>
+<a class="mail" href="mailto:info@velqore.eu?subject=Enquiry%20about%20Velqore%20pieces&amp;body=Hello%20Velqore%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20your%20pieces.%0A%0A"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3.5 6.5 12 13l8.5-6.5"/></svg>Email us</a>
+<p style="margin:0;color:#C9BFAF;font-size:15px">info@velqore.eu</p>
 </div>
 </section>
 
@@ -204,7 +205,7 @@ footer{background:url(texture.png) repeat,var(--char);color:#D8D0C3;padding:56px
 <div class="wrap cols">
 <div style="gap:0"><span class="serif" style="font-size:26px;line-height:1.1;letter-spacing:.28em;color:#F4EFE6">VELQORE</span><span class="serif" style="font-size:19px;line-height:1.2;font-style:italic;color:var(--sky)">Elevate your space</span></div>
 <div><b>Explore</b><a href="#shop">The Céleste Vase</a><a href="#collection">The collection</a><a href="#film">The film</a></div>
-<div><b>Get in touch</b><a class="wa-link" href="https://wa.me/" target="_blank" rel="noopener" data-msg="Hello Velqore, I would like to know more about your pieces.">WhatsApp</a><span>[your@email.com]</span><span>[Instagram handle]</span></div>
+<div><b>Get in touch</b><a href="mailto:info@velqore.eu?subject=Enquiry%20about%20Velqore%20pieces&amp;body=Hello%20Velqore%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20your%20pieces.%0A%0A">info@velqore.eu</a><span>[Instagram handle]</span></div>
 </div>
 <div class="wrap" style="margin-top:40px;padding-top:20px;border-top:1px solid #45413C;font-size:14px;color:#A79F92">© 2026 Velqore. All rights reserved.</div>
 </footer>
@@ -236,7 +237,7 @@ footer{background:url(texture.png) repeat,var(--char);color:#D8D0C3;padding:56px
 <h2 class="serif" id="lbName" style="font-size:clamp(36px,4vw,48px);font-weight:400">The Céleste Vase</h2>
 <p id="lbDesc" style="margin:0;font-size:17px;max-width:44ch"></p>
 <dl style="margin:0"><dt>Colour</dt><dd id="lbColour"></dd><dt>Form</dt><dd id="lbForm"></dd><dt>Size</dt><dd id="lbSize"></dd></dl>
-<a class="btn dark wa-link" id="lbAsk" href="https://wa.me/" target="_blank" rel="noopener" style="align-self:flex-start">Ask about this piece on WhatsApp</a>
+<a class="btn dark" id="lbAsk" href="mailto:info@velqore.eu?subject=Enquiry%20about%20Velqore%20pieces&amp;body=Hello%20Velqore%2C%0A%0AI%20would%20like%20to%20know%20more%20about%20your%20pieces.%0A%0A" style="align-self:flex-start">Ask about this piece by email</a>
 <div class="lb-nav"><button id="lbPrev" aria-label="Previous piece"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M15 5l-7 7 7 7"/></svg></button><button id="lbNext" aria-label="Next piece"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M9 5l7 7-7 7"/></svg></button></div>
 </div></div></div>
 
@@ -264,11 +265,10 @@ const items=[
 ];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 const $=id=>document.getElementById(id);
-// Your WhatsApp number in international form, digits only, e.g. 35799123456. Leave empty until you have it.
-const WHATSAPP='35799043243';
+// The address the email buttons write to.
+const EMAIL='info@velqore.eu';
 const num=i=>'No. '+String(i+1).padStart(2,'0');
-const wa=msg=>'https://wa.me/'+WHATSAPP+'?text='+encodeURIComponent(msg);
-document.querySelectorAll('.wa-link').forEach(a=>{if(a.dataset.msg)a.href=wa(a.dataset.msg)});
+const mail=(subject,body)=>'mailto:'+EMAIL+'?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
 
 $('grid').innerHTML=items.map((p,i)=>`<button type="button" class="card piece" data-i="${i}" aria-label="Open ${esc(p.name)}">
 <div class="thumb"><img src="${p.img}" alt="${esc(p.name)}"></div>
@@ -281,7 +281,7 @@ const show=i=>{
  $('lbName').textContent=p.name;$('lbDesc').textContent=p.desc;
  $('lbColour').textContent=p.colour;$('lbForm').textContent=p.form;$('lbSize').textContent=p.size;
  $('lbCount').textContent=num(cur)+' of '+String(items.length).padStart(2,'0');
- $('lbAsk').href=wa('Hello Velqore, I would like to know more about '+p.name+' ('+num(cur)+').');
+ $('lbAsk').href=mail('Enquiry about '+p.name+' ('+num(cur)+')','Hello Velqore,\n\nI would like to know more about '+p.name+' ('+num(cur)+').\n\n');
 };
 const open=i=>{lastFocus=document.activeElement;show(i);$('lb').hidden=false;requestAnimationFrame(()=>$('lb').classList.add('on'));document.body.style.overflow='hidden';$('lbClose').focus();};
 const close=()=>{$('lb').classList.remove('on');document.body.style.overflow='';setTimeout(()=>{$('lb').hidden=true},300);if(lastFocus)lastFocus.focus();};
