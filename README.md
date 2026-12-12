@@ -34,3 +34,4 @@ Visitors contact Velqore at info@velqore.eu. The "Email us" button, the footer l
 - If another website tries to show this page inside a frame, the page hides itself.
 - Photos have their hidden metadata (dates, editing software) removed.
 - `.well-known/security.txt` tells security researchers where to report a problem. Update its `Expires` date before 12 December 2027.
+- `_config.yml` keeps this README off the public website (GitHub Pages builds the site with Jekyll) and makes sure `.well-known/security.txt` is published.

@@ -1,0 +1,8 @@
+# GitHub Pages build settings.
+# Publish security.txt (folders starting with a dot are skipped by default).
+include:
+  - .well-known
+# Keep repository notes off the public website.
+exclude:
+  - README.md
+  - _config.yml
