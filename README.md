@@ -14,7 +14,7 @@ Home page for Velqore, a home decor brand of sculptural vases. The site is a gal
 
 ## Run it
 
-Open `index.html` in a browser. No build step is needed. Fonts load from Google Fonts.
+Open `index.html` in a browser. No build step is needed. The fonts (Cormorant Garamond, Jost and Pinyon Script, all under the SIL Open Font License) are stored in `fonts/`, so the page loads nothing from other websites.
 
 ## Still to do
 
@@ -25,3 +25,12 @@ Open `index.html` in a browser. No build step is needed. Fonts load from Google 
 ## Contact
 
 Visitors contact Velqore at info@velqore.eu. The "Email us" button, the footer link and each piece's "Ask about this piece by email" button open a new email draft in the visitor's email app, with the subject and a first line already filled in. Each piece's draft names that piece. The address is set in `const EMAIL` in the script in `index.html`, and in the `mailto:` links of the contact section and the footer.
+
+## Security
+
+- The page has a Content Security Policy (the `Content-Security-Policy` meta tag at the top of `index.html`). Browsers will only load files from this site and will only run the one script in the page.
+- **If you edit the `<script>` in `index.html`, the page's buttons stop working until you update the `sha256-...` value in that meta tag.** The browser's console shows the new value to use in its error message. Ask Claude to do this for you.
+- The email address is put together by the script, so it does not appear as plain text in the page's HTML for spam bots to collect.
+- If another website tries to show this page inside a frame, the page hides itself.
+- Photos have their hidden metadata (dates, editing software) removed.
+- `.well-known/security.txt` tells security researchers where to report a problem. Update its `Expires` date before 12 December 2027.
